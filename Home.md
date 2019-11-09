@@ -1,4 +1,4 @@
-**Сессия:** 3 - 16 декабря
+**Сессия:** 25 ноября - 6 декабря
 
 **Все материалы:** https://drive.google.com/drive/folders/1lCQs2gf6EB932jRz4DkpKuKjO0qgImGF
 
